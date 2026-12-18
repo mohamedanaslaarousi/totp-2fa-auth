@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}
+<h1>Two-factor check</h1>
+<p>Enter the 6-digit code from your authenticator app, or one of your backup codes.</p>
+<form method="post">
+<input name="code" placeholder="123456 or xxxx-xxxx" required autocomplete="one-time-code" inputmode="text">
+<button>Verify</button>
+</form>
+{% endblock %}

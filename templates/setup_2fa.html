@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<h1>Enable two-factor authentication</h1>
+<p>Scan this QR code with an authenticator app (Google Authenticator, Authy, 1Password...).</p>
+<img src="data:image/png;base64,{{ qr }}" alt="TOTP QR code">
+<p>Can't scan? Enter this key manually: <code id="secret">{{ secret }}</code></p>
+<form method="post">
+<input name="code" placeholder="6-digit code" required inputmode="numeric" autocomplete="one-time-code">
+<button>Confirm and enable</button>
+</form>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<h1>Create account</h1>
+<form method="post">
+<input name="username" placeholder="Username" required autocomplete="username">
+<input name="password" type="password" placeholder="Password (10+ characters)" required autocomplete="new-password">
+<input name="confirm" type="password" placeholder="Confirm password" required autocomplete="new-password">
+<button>Register</button>
+</form>
+<p>Already registered? <a href="{{ url_for('login') }}">Log in</a></p>
+{% endblock %}

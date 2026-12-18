@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<h1>2FA enabled</h1>
+<p><strong>Save these backup codes now.</strong> Each works once and they will not be shown again.</p>
+<ul>{% for c in codes %}<li><code>{{ c }}</code></li>{% endfor %}</ul>
+<p><a href="{{ url_for('dashboard') }}">Continue to dashboard</a></p>
+{% endblock %}
